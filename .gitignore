@@ -1,0 +1,21 @@
+# Publish only source, resources and documentation.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/THIRD_PARTY_NOTICES.md
+!/NeoMASL.slnx
+!/NeoMASL.vcxproj
+!/NeoMASL.vcxproj.filters
+!/src/
+/src/**
+!/src/main.cpp
+!/src/*/
+!/src/*/*.cpp
+!/src/*/*.h
+!/resources/
+/resources/*
+!/resources/*.rc
+!/resources/NeoMASL.ico
+!/MMS.md

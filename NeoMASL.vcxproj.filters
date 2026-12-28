@@ -1,0 +1,160 @@
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Application">
+      <UniqueIdentifier>{5945446F-431E-5027-AD12-970748A6B9AD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Window">
+      <UniqueIdentifier>{01476F3A-1374-5E6B-AA39-CD03C730E201}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scenario">
+      <UniqueIdentifier>{8D5B3EF0-0097-53E8-8649-1B16D0A4EF34}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Graphics">
+      <UniqueIdentifier>{1E314A21-4E3C-577F-BAFF-4293028158E1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Audio">
+      <UniqueIdentifier>{12835AF9-D114-5E29-8B6D-ABBA11D36BB3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Media">
+      <UniqueIdentifier>{2CC89E8B-D2E8-5150-9793-E85A8907278A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Archive">
+      <UniqueIdentifier>{85758B02-F492-55F9-A1DB-B4D27AD87DC4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources">
+      <UniqueIdentifier>{98F1FA36-1BC0-5435-872F-DDBD6F24D60F}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="resources\NeoMASL.rc">
+      <Filter>Resources</Filter>
+    </ResourceCompile>
+    <Image Include="resources\NeoMASL.ico">
+      <Filter>Resources</Filter>
+    </Image>
+    <ClCompile Include="src\Archive\archive.cpp">
+      <Filter>Archive</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Archive\sevenzip.cpp">
+      <Filter>Archive</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Audio\audio.cpp">
+      <Filter>Audio</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Graphics\graphics.cpp">
+      <Filter>Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Archive\legacy.cpp">
+      <Filter>Archive</Filter>
+    </ClCompile>
+    <ClCompile Include="src\main.cpp" />
+    <ClCompile Include="src\Media\media.cpp">
+      <Filter>Media</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Graphics\mms.cpp">
+      <Filter>Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Scenario\movie.cpp">
+      <Filter>Scenario</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Scenario\msl_header.cpp">
+      <Filter>Scenario</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Graphics\nak.cpp">
+      <Filter>Graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Scenario\play_options.cpp">
+      <Filter>Scenario</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\playback.cpp">
+      <Filter>Application</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\playback_clock.cpp">
+      <Filter>Application</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Window\player_menu.cpp">
+      <Filter>Window</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Window\theme.cpp">
+      <Filter>Window</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Audio\player_volume.cpp">
+      <Filter>Audio</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Scenario\scenario.cpp">
+      <Filter>Scenario</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Archive\volumes.cpp">
+      <Filter>Archive</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Window\window.cpp">
+      <Filter>Window</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Window\window_settings.cpp">
+      <Filter>Window</Filter>
+    </ClCompile>
+    <ClInclude Include="src\Archive\archive.h">
+      <Filter>Archive</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Graphics\graphics.h">
+      <Filter>Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Audio\audio.h">
+      <Filter>Audio</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\core.h">
+      <Filter>Application</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Archive\legacy.h">
+      <Filter>Archive</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Media\media.h">
+      <Filter>Media</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Graphics\mms.h">
+      <Filter>Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Scenario\movie.h">
+      <Filter>Scenario</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Scenario\msl_header.h">
+      <Filter>Scenario</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Graphics\nak.h">
+      <Filter>Graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Scenario\play_options.h">
+      <Filter>Scenario</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\playback.h">
+      <Filter>Application</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\playback_clock.h">
+      <Filter>Application</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Window\player_menu.h">
+      <Filter>Window</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Window\theme.h">
+      <Filter>Window</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Audio\player_volume.h">
+      <Filter>Audio</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Scenario\scenario.h">
+      <Filter>Scenario</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Archive\sevenzip.h">
+      <Filter>Archive</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Archive\volumes.h">
+      <Filter>Archive</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Window\window.h">
+      <Filter>Window</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Window\window_settings.h">
+      <Filter>Window</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
